@@ -96,6 +96,7 @@ string getPin(const string& prompt = "PIN (4 digits): ") {
 }
 
 int main() {
+    system("chcp 65001 > nul");
     Bank bank("National Trust Bank");
 
     while (true) {
